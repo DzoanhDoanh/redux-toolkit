@@ -4,9 +4,10 @@ import { deletePost } from "../../blog.reducer";
 
 interface PostItemProps {
   post: Post
+  handleStartEditing: (postId:string) => void
 }
 
-export default function PostItem({post}:PostItemProps) {
+export default function PostItem({post, handleStartEditing}:PostItemProps) {
 
   const dispatch = useDispatch()
 
@@ -37,6 +38,7 @@ export default function PostItem({post}:PostItemProps) {
               <button
                 type="button"
                 className="rounded-l-lg border border-gray-200 bg-white py-2 px-4 text-sm font-medium text-gray-900 hover:bg-gray-100 hover:text-blue-700 focus:z-10 focus:text-blue-700 focus:ring-2 focus:ring-blue-700"
+                onClick={() => handleStartEditing(post.id)}
               >
                 Edit
               </button>
