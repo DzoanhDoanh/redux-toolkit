@@ -1,7 +1,7 @@
 import { useDispatch, useSelector } from "react-redux";
 import PostItem from "../post-item";
 import type { RootState } from "../../../../store";
-import { startEditingPost } from "../../blog.reducer";
+import { startEditingPost } from "../../blog.slice";
 
 export default function PostList() {
   const dispatch = useDispatch()

@@ -1,6 +1,6 @@
 import { useDispatch } from "react-redux";
 import type { Post } from "../../../../types/blog.type";
-import { deletePost } from "../../blog.reducer";
+import { deletePost } from "../../blog.slice";
 
 interface PostItemProps {
   post: Post
